@@ -160,7 +160,7 @@ namespace UtinniCoreDotNet.UI.Controls
                         return;
                     }
 
-                    parent.Value += parent.Increment;
+                    parent.Value = Math.Min(parent.Value + parent.Increment, parent.Maximum);
                 }
             }
 
@@ -223,7 +223,7 @@ namespace UtinniCoreDotNet.UI.Controls
                         return;
                     }
 
-                    parent.Value -= parent.Increment;
+                    parent.Value = Math.Max(parent.Value - parent.Increment, parent.Minimum);
                 }
             }
 
