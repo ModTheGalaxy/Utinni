@@ -134,7 +134,7 @@ namespace UtinniCoreDotNet.UI.Forms
         private void btnSave_Click(object sender, System.EventArgs e)
         {
             DialogResult confirmResult = MessageBox.Show("Are you sure you want to Save?", "Confirm Save", MessageBoxButtons.OKCancel);
-            if (confirmResult == DialogResult.Yes)
+            if (confirmResult == DialogResult.OK)
             {
                 mainHotkeyManager.Save();
 
